@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://syncl123.github.io/mediterranean-sound-notes/sitemap.xml
